@@ -26,7 +26,7 @@ const io = new Server(server, {
 
 console.log("client" + process.env.CLIENT_ORIGIN)
 
-const PORT = process.env.PORT || 4000;
+const PORT = 4001;
 
 // Simple word list (expand for production)
 const WORDS = [
